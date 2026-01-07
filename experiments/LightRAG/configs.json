@@ -1,0 +1,14 @@
+{
+    "csv_file_path": "data/txt_books_urls.csv",
+    "alice_adventures_in_wonderland":
+    {
+        "book_title": "Alice's Adventures in Wonderland",
+        "working_directory": "working_directories/alice_adventures_in_wonderland/",
+        "queries": [
+            "What is the main theme of the book?",
+            "Describe the character of the Mad Hatter.",
+            "What role does the Cheshire Cat play in the story?"
+        ],
+        "compare_with_naive_approach": true
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "doc-2378a679eeaf563fb54b62f818dc2312": {
+    "status": "failed",
+    "error_msg": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: .... You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "content_summary": "﻿The Project Gutenberg eBook of Alice's Adventures in Wonderland\r\n    \r\nThis ebook is for the use of anyone anywhere in the United States and\r\nmost other parts of the world at no cost and with almost no restrictions\r\nwhatsoever. You may copy it, give...",
+    "content_length": 167668,
+    "created_at": "2026-01-07T18:32:13.134182+00:00",
+    "updated_at": "2026-01-07T18:40:01.768091+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260107_193213_5736f660",
+    "metadata": {
+      "processing_start_time": 1767811191,
+      "processing_end_time": 1767811201
+    },
+    "chunks_list": []
+  }
+}
